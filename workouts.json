@@ -1,86 +1,8 @@
 {
   "workouts": [
     {
-      "id": "morning-pyramid-45",
-      "name": "Morning Pyramid · 45 min",
-      "intervals": [
-        {
-          "zone": 1,
-          "seconds": 180
-        },
-        {
-          "zone": 2,
-          "seconds": 240
-        },
-        {
-          "zone": 3,
-          "seconds": 120
-        },
-        {
-          "zone": 4,
-          "seconds": 60
-        },
-        {
-          "zone": 1,
-          "seconds": 120
-        },
-        {
-          "zone": 3,
-          "seconds": 240
-        },
-        {
-          "zone": 2,
-          "seconds": 120
-        },
-        {
-          "zone": 4,
-          "seconds": 180
-        },
-        {
-          "zone": 2,
-          "seconds": 120
-        },
-        {
-          "zone": 5,
-          "seconds": 120
-        },
-        {
-          "zone": 2,
-          "seconds": 180
-        },
-        {
-          "zone": 3,
-          "seconds": 240
-        },
-        {
-          "zone": 4,
-          "seconds": 180
-        },
-        {
-          "zone": 2,
-          "seconds": 120
-        },
-        {
-          "zone": 5,
-          "seconds": 60
-        },
-        {
-          "zone": 6,
-          "seconds": 30
-        },
-        {
-          "zone": 1,
-          "seconds": 150
-        },
-        {
-          "zone": 1,
-          "seconds": 240
-        }
-      ]
-    },
-    {
-      "id": "quick-zones-30",
-      "name": "Quick Morning Zones · 30 min",
+      "id": "z5-1on-4off-30",
+      "name": "Z5 Repeats · 5 × 1 min",
       "intervals": [
         {
           "zone": 1,
@@ -88,55 +10,47 @@
         },
         {
           "zone": 2,
+          "seconds": 180
+        },
+        {
+          "zone": 5,
+          "seconds": 60
+        },
+        {
+          "zone": 2,
           "seconds": 240
         },
         {
-          "zone": 3,
-          "seconds": 120
-        },
-        {
-          "zone": 1,
+          "zone": 5,
           "seconds": 60
         },
         {
-          "zone": 4,
-          "seconds": 180
-        },
-        {
           "zone": 2,
-          "seconds": 120
-        },
-        {
-          "zone": 4,
-          "seconds": 180
-        },
-        {
-          "zone": 2,
-          "seconds": 120
+          "seconds": 240
         },
         {
           "zone": 5,
           "seconds": 60
         },
         {
-          "zone": 1,
-          "seconds": 120
+          "zone": 2,
+          "seconds": 240
         },
         {
           "zone": 5,
           "seconds": 60
         },
         {
-          "zone": 1,
-          "seconds": 120
+          "zone": 2,
+          "seconds": 240
+        },
+        {
+          "zone": 5,
+          "seconds": 60
         },
         {
           "zone": 2,
-          "seconds": 120
-        },
-        {
-          "zone": 1,
-          "seconds": 180
+          "seconds": 240
         }
       ]
     },
