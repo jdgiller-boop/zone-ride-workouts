@@ -1,0 +1,19 @@
+{
+  "workouts": [
+    {
+      "id": "threshold-4x5",
+      "name": "Threshold 4×5",
+      "intervals": [
+        { "zone": 2, "minutes": 10 },
+        { "zone": 4, "minutes": 5 },
+        { "zone": 1, "minutes": 3 },
+        { "zone": 4, "minutes": 5 },
+        { "zone": 1, "minutes": 3 },
+        { "zone": 4, "minutes": 5 },
+        { "zone": 1, "minutes": 3 },
+        { "zone": 4, "minutes": 5 },
+        { "zone": 1, "minutes": 5 }
+      ]
+    }
+  ]
+}
