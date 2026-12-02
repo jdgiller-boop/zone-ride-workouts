@@ -1,18 +1,185 @@
 {
   "workouts": [
     {
+      "id": "morning-pyramid-45",
+      "name": "Morning Pyramid · 45 min",
+      "intervals": [
+        {
+          "zone": 1,
+          "seconds": 180
+        },
+        {
+          "zone": 2,
+          "seconds": 240
+        },
+        {
+          "zone": 3,
+          "seconds": 120
+        },
+        {
+          "zone": 4,
+          "seconds": 60
+        },
+        {
+          "zone": 1,
+          "seconds": 120
+        },
+        {
+          "zone": 3,
+          "seconds": 240
+        },
+        {
+          "zone": 2,
+          "seconds": 120
+        },
+        {
+          "zone": 4,
+          "seconds": 180
+        },
+        {
+          "zone": 2,
+          "seconds": 120
+        },
+        {
+          "zone": 5,
+          "seconds": 120
+        },
+        {
+          "zone": 2,
+          "seconds": 180
+        },
+        {
+          "zone": 3,
+          "seconds": 240
+        },
+        {
+          "zone": 4,
+          "seconds": 180
+        },
+        {
+          "zone": 2,
+          "seconds": 120
+        },
+        {
+          "zone": 5,
+          "seconds": 60
+        },
+        {
+          "zone": 6,
+          "seconds": 30
+        },
+        {
+          "zone": 1,
+          "seconds": 150
+        },
+        {
+          "zone": 1,
+          "seconds": 240
+        }
+      ]
+    },
+    {
+      "id": "quick-zones-30",
+      "name": "Quick Morning Zones · 30 min",
+      "intervals": [
+        {
+          "zone": 1,
+          "seconds": 120
+        },
+        {
+          "zone": 2,
+          "seconds": 240
+        },
+        {
+          "zone": 3,
+          "seconds": 120
+        },
+        {
+          "zone": 1,
+          "seconds": 60
+        },
+        {
+          "zone": 4,
+          "seconds": 180
+        },
+        {
+          "zone": 2,
+          "seconds": 120
+        },
+        {
+          "zone": 4,
+          "seconds": 180
+        },
+        {
+          "zone": 2,
+          "seconds": 120
+        },
+        {
+          "zone": 5,
+          "seconds": 60
+        },
+        {
+          "zone": 1,
+          "seconds": 120
+        },
+        {
+          "zone": 5,
+          "seconds": 60
+        },
+        {
+          "zone": 1,
+          "seconds": 120
+        },
+        {
+          "zone": 2,
+          "seconds": 120
+        },
+        {
+          "zone": 1,
+          "seconds": 180
+        }
+      ]
+    },
+    {
       "id": "threshold-4x5",
       "name": "Threshold 4×5",
       "intervals": [
-        { "zone": 2, "minutes": 10 },
-        { "zone": 4, "minutes": 5 },
-        { "zone": 1, "minutes": 3 },
-        { "zone": 4, "minutes": 5 },
-        { "zone": 1, "minutes": 3 },
-        { "zone": 4, "minutes": 5 },
-        { "zone": 1, "minutes": 3 },
-        { "zone": 4, "minutes": 5 },
-        { "zone": 1, "minutes": 5 }
+        {
+          "zone": 2,
+          "minutes": 10
+        },
+        {
+          "zone": 4,
+          "minutes": 5
+        },
+        {
+          "zone": 1,
+          "minutes": 3
+        },
+        {
+          "zone": 4,
+          "minutes": 5
+        },
+        {
+          "zone": 1,
+          "minutes": 3
+        },
+        {
+          "zone": 4,
+          "minutes": 5
+        },
+        {
+          "zone": 1,
+          "minutes": 3
+        },
+        {
+          "zone": 4,
+          "minutes": 5
+        },
+        {
+          "zone": 1,
+          "minutes": 5
+        }
       ]
     }
   ]
